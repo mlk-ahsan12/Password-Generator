@@ -1,0 +1,109 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    padding: 10px;
+    margin: 10px;
+    font-family: "poppins";
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background : linear-gradient(155deg , #fff121 , #0f172a )
+}
+
+h2 {
+    font-size: 30px;
+    margin: 10px;
+    color: #fff121;
+}
+
+.mainDiv{
+    border-radius: 15px;
+    background:linear-gradient(120deg , #4165bbc7 , #bb415bc7);
+    width: 50%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.inputDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    padding-left: 10px;
+    margin-bottom: 10px;
+}
+
+.inputDiv input {
+    padding: 8px;
+    font-size: medium;
+    font-family: '';
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+    border : none ;
+    width: 65%;
+    outline: none;
+}
+
+#copyBtn{
+    font-size: medium;
+    border : none ;
+    padding: 8px;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    cursor: pointer;
+}
+
+.option{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin: 5px;
+    font-size: larger;
+    justify-content: start;
+    gap: 10px;
+    padding-left: 130px;
+    font-size: large;
+}
+
+#number {
+    margin-left: 24px;
+    background-color: #57d138;
+    padding-left: 10px;
+}
+
+#lowerCase {
+    margin-left: 21px;
+    background-color: #57d138;
+}
+
+#upperCase {
+    margin-left: 5px;
+    background-color: #57d138;
+}
+
+#symbol {
+    margin-left: 20px;
+    background-color: #57d138;
+}
+#generateBtn{
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 600;
+    color: white;
+    outline: none;
+    background: linear-gradient(100deg , #57d138 , #306bf7);
+    cursor: pointer;
+}
